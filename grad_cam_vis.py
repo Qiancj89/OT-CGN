@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import os
 import cv2
 import torch
@@ -10,11 +18,11 @@ from tqdm import tqdm
 from advanced_models import Advanced_CMGC_Net
 
 CONFIG = {
-    "test_dir": r"D:\OT3\PreprocessedTestData",
-    "test_csv": r"D:\OT3\advanced_model\advanced_test_clinical_data.csv",
-    "train_csv": r"D:\OT3\advanced_model\advanced_clinical_data.csv",
-    "checkpoint_path": r"D:\OT3\advanced_model\checkpoints_advanced\best_combined_model.pth", 
-    "output_dir": r"D:\OT3\advanced_model\interpretability_vis\All_Patients_CAM",
+    "test_dir": str(DATA_ROOT / 'PreprocessedTestData'),
+    "test_csv": str(DATA_ROOT / 'advanced_test_clinical_data.csv'),
+    "train_csv": str(DATA_ROOT / 'advanced_clinical_data.csv'),
+    "checkpoint_path": str(CODE_ROOT / 'checkpoints_advanced' / 'best_combined_model.pth'), 
+    "output_dir": str(CODE_ROOT / 'interpretability_vis' / 'All_Patients_CAM'),
     "device": "cuda" if torch.cuda.is_available() else "cpu"
 }
 

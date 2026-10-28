@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

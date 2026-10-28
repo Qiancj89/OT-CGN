@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import os
 import cv2
 import torch
@@ -19,15 +27,15 @@ from sklearn.metrics import (
 from advanced_models import Advanced_CMGC_Net
 
 CONFIG = {
-    "train_dir": r"D:\OT3\augmented_dataset\train",
-    "val_dir": r"D:\OT3\augmented_dataset\val",
-    "csv_path": r"D:\OT3\advanced_model\advanced_clinical_data.csv",
+    "train_dir": str(DATA_ROOT / 'augmented_dataset' / 'train'),
+    "val_dir": str(DATA_ROOT / 'augmented_dataset' / 'val'),
+    "csv_path": str(DATA_ROOT / 'advanced_clinical_data.csv'),
     "batch_size": 8, 
     "lr": 4e-5, "epochs": 200,
     "device": "cuda" if torch.cuda.is_available() else "cpu",
-    "save_dir": r"D:\OT3\advanced_model\checkpoints_advanced",
-    "log_path": r"D:\OT3\advanced_model\train.log",
-    "vis_dir": r"D:\OT3\advanced_model\checkpoints_advanced\train_vis"
+    "save_dir": str(CODE_ROOT / 'checkpoints_advanced'),
+    "log_path": str(CODE_ROOT / 'train.log'),
+    "vis_dir": str(CODE_ROOT / 'checkpoints_advanced' / 'train_vis')
 }
 
 NUM_CLASSES_LIST = [4, 2, 2, 2, 2, 2, 2]

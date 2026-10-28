@@ -1,0 +1,268 @@
+{
+  "scope": "Source-only public copy of the manuscript's completed in-house experiments",
+  "files": [
+    {
+      "path": "advanced_models.py",
+      "source_sha256": "0ebd014e42a92571bf4cfc66aa249f97f61003871dbc6f7cc310428e9ed1fdf1",
+      "published_sha256": "27183a8b06d7f9fdd8b74a729598424eeb3c38625688ad898949bf8a6b705e07",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "train_advanced.py",
+      "source_sha256": "bda82cd2433c3ac73fdde6e4bd4fea320dcd7b8c161db1269eb99e3f0278b651",
+      "published_sha256": "28e08d2afc9ce0107ad3f7ee1b05ccae0e059c4a5dcd0ec8a35096a291f6df13",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "inference_advanced.py",
+      "source_sha256": "e0dd02d6a8f8aa34e0b5147b5625b46dde086bf26318c0745b7f74460a78e8fd",
+      "published_sha256": "f10c6968b824c67bd9bd615dcd462a1e1d6e0063e32306a9635dc431967efece",
+      "unnecessary_chinese_comments_removed": 1
+    },
+    {
+      "path": "train_kfold.py",
+      "source_sha256": "ce9ae0d8d15a476bdc5a1580e84ca6d8f87eb7649706fd60a962d82b9d75a631",
+      "published_sha256": "dbf94fff9eb9548bdc032d0f43efc39ec9f0325b2b198bc0a591eff0e77f73f6",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "grad_cam_vis.py",
+      "source_sha256": "a6ee823f7e7772d576af81bb3c66a4491e2c0a1abb1976fa803a9d366e435a74",
+      "published_sha256": "37f7969a0692a109c7cb17851cf4cc4de58e7e1e78a4f2fbfaa25fc97c1d649c",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "concept_correlation_analysis.py",
+      "source_sha256": "fbd834faf4eb0654339a4985f98bb82f11a244d6dc46f2baaa978902c41451fd",
+      "published_sha256": "2a2d2cfdcb7a98925f7a20fe30097f7fd48966607c728e6e848f4216677b1226",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "run_all_experiments.py",
+      "source_sha256": "81c4496bdd28c394286e87fce36c82daab5ecae48d8a3e23c1ef73da11423a8c",
+      "published_sha256": "defbc76eb95a32bc60c68da0e8008aa5df666dd85b80815978b7683ef4b33b7c",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "run_all_experiments.cmd",
+      "source_sha256": "aaa14860eed1b5688c961b12541023208aa009c05d459470bc06ad07da2ee113",
+      "published_sha256": "5346d6ebb62db03fb0126fa64a524ebfb11787ef48dfd5de2f7cfff22f6b827b",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_ablation/ablation_models.py",
+      "source_sha256": "ee61d23d15ee12f0e9bd65c38b719d805ca3e37e5f023fe6808533bb722b75b4",
+      "published_sha256": "50d738084430176cc13fc309c6a8f7db9ac85bb4aeaf4b5e567d52cf4243518c",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_ablation/train_ablation.py",
+      "source_sha256": "19e6e914f7c6fc0716b4d8145700298a5e9444f939f13afa32da799243835366",
+      "published_sha256": "c1659320555ca282457838441eae68ff3cdfaf85bdc405e0d129ecc66b298d38",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_ablation/inference_ablation.py",
+      "source_sha256": "eb9f81c67ebc988f45f5cd26d8ce1ca236cb0e614b7c7e1ef09d45396a812af4",
+      "published_sha256": "5f8dcb1b59e764ace43d14e8f6cf02f9709349a9712953a32a72ede9b3a572df",
+      "unnecessary_chinese_comments_removed": 1
+    },
+    {
+      "path": "exp_baseline/baseline_models.py",
+      "source_sha256": "ea419f5cf109a6afea2a85e078ca6460004a6309672b3312dc90aaf5afa745e9",
+      "published_sha256": "d0561b307e93751d025cfe792a5bd241acaad14ceb6df7146927d23590bcf532",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_baseline/unified_baseline_models.py",
+      "source_sha256": "f24076e7adb7585578af3b8a0fbfd437397ac0b78ef3b19af9332e18303196d7",
+      "published_sha256": "7e30a2d8f91e1558f68fe0b6f0fc8f941a745892334b485bf0cb59c74a9f307f",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_baseline/train_baseline.py",
+      "source_sha256": "b7dc1b3f1c583db3ac836f97cae193f8f0976d33f1a2914347d38a378412ccf7",
+      "published_sha256": "970a3d6ed80cdbccdaa886ed75137cce0ec73805658f71366d6654b4cd18f0f1",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_baseline/train_unified_baseline.py",
+      "source_sha256": "4eabe25aa00a616a503a5cde1775c92e00028f41a4a38baab768b5e92188f0d1",
+      "published_sha256": "b76995109d85425ce60284e526eaded13e88289759a479863cf87bb1cecfe823",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "exp_evaluation/eval_clinical_comprehensive.py",
+      "source_sha256": "eb0bb115f3025b317dfd1a0b0316eb17585dffd5c8a57da537c43beb3d5572eb",
+      "published_sha256": "dab0958c9547d79e07e38a3ff36b2bc76495eb76a255970022dac19aec7f63f5",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/biomarker_baselines.py",
+      "source_sha256": "f336b4ebd3d3854ce36aee13a0fbdea504512ae48bbfd7162088d88deafb37c4",
+      "published_sha256": "45ddb7a68443e5ecec16ee3c6334546713e094027a436ddcb42c2eaf89a5e9ff",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/evaluate_multiseed.py",
+      "source_sha256": "d57abcdca41aea88e8093ff7caec0c23fc916483687bb51677ca99ad087d7546",
+      "published_sha256": "a885d502809fdc294b3935983b2e635a09630202a4f04de79f78f57bcaa84c5b",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/evaluate_original_baselines.py",
+      "source_sha256": "ee063110b6cb49886a0affc9241273c0fb0fa8c4314600d618c1329fc50dc2db",
+      "published_sha256": "bfd796b66aac67a4b00440df2fe08292d864e71e02b13b81fee0fb0d6f2fc012",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/verify_multiseed_outputs.py",
+      "source_sha256": "4f47c472592cfdcd280b674378ccbe80359c1e7511bffd094fb46547598e82e0",
+      "published_sha256": "7562e6dcc6ac94c2507e7ea535c136817b3a119b4e6f27052cbb0aacc6d641f7",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/test_multiseed_evaluation.py",
+      "source_sha256": "8f96a1508d14fa396e5f0bf0eb45dae57cc4c7a36be13632e66c3651503f0906",
+      "published_sha256": "47b5e1a4d16083695125b5d06e727f4456aa73498a47967bb594fefe45ca70a4",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/model_parameter_counts.py",
+      "source_sha256": "53863a95041326c28a579dc9870dc7ba5c4cf46549bf13bce841221374c80326",
+      "published_sha256": "ecb463de502cb8b6dd7bebd636356dde2a9242ad8f4ac49e5412d40035e85d36",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/inspect_gamma.py",
+      "source_sha256": "b4f48718794a55a2dda8e5c2a9353c6f4c9e13f3b0635329c9777185d8da7fc3",
+      "published_sha256": "a8de411c35a1f4e05ee17ea5001873ee30417367f525262aab4ddad821bf79f9",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/run_multiseed_ablation.cmd",
+      "source_sha256": "e52dd5774797138cf124f99d59bd76c33c6f6fc08eb4638387f2d1697a8045af",
+      "published_sha256": "e6f0debead64cdc3f75ae86e4ecc061a9225d8c3c43ec1f14e5303d9a2dc3360",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/run_multiseed_evaluation.cmd",
+      "source_sha256": "055f8748d9ac966d5508afda2e42b71c30b223d734201434661190b79fd5854d",
+      "published_sha256": "4a90d115855baa430c4db24062ec222e8de387b7469af461c43b5d89a4b7b9e5",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/run_original_baseline_evaluation.cmd",
+      "source_sha256": "a57455a0c8e72deff56fb36462b1dfff49a02d416781b3da3c9839c4268408b5",
+      "published_sha256": "af6c6a62bc07af1c770716ce097fcd4ffb02a4531600395443459d7b699b4d6e",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/sensitivity/sensitivity.py",
+      "source_sha256": "ab76b6b10afc2b52ff9e397ecc87e36db1c4f17fea064d19b425be7e7fa966ec",
+      "published_sha256": "90734da03ac36f8c2b2a5f939637b6dd7c82dee049a9ab2933696b1704a2f66f",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/sensitivity/analyze_completed_sensitivity.py",
+      "source_sha256": "bbe9ebd5ecf615b7954636c3d3eb6e040d754d08a2cc3acd757d9eb4e325ff95",
+      "published_sha256": "1a5266f9c1d601b76132a4015d3339882327e87b23458393884f200630f7c4ff",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/sensitivity/rescore_pair_proxies.py",
+      "source_sha256": "1d9da10fd21b55d26c9727a18c8dffbe14ce90012a425154ec75c04da8036e0c",
+      "published_sha256": "50e3d0dabeb7fdad596cfab41935df0bd814cd3162a98e2f3f5dd7a0914350dc",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/sensitivity/run_fast_sensitivity.cmd",
+      "source_sha256": "e0921d8e1ba8315fceed6fd04b23ecfaab57dcf0f48d2545b2b51727c5156e2d",
+      "published_sha256": "000c042eb34e885c296bf28e507f1f7df84a19332a39f46b4d0045128116cf42",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/sensitivity/run_optional_training_sensitivity.cmd",
+      "source_sha256": "d1252935824effc1e84fa765bbcd7f2b76daa8572f8ead003617426d688acef9",
+      "published_sha256": "af2fc5c84264d3a192ff1d410fb647fccfeef696aa26ac538eb6883acf7f8100",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/controlled_ablation/run.py",
+      "source_sha256": "a4a533c4e6e3ec59cb17200c30efc3d814fee3ab53f52fb868f841a30d3cb0ba",
+      "published_sha256": "a28caf31a5a96a85889d7316e14032a0e771e72045f2c94ff100f04e250e7696",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/controlled_ablation/analyze_completed.py",
+      "source_sha256": "2feb0eede64eaae65478cbfbc256c76613a70ccd0222c49a9df88b9cf2b286bf",
+      "published_sha256": "1451c0b006f3888728f2cb1efd5f45f659749196bea21d40be901c28b29f1ff4",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/controlled_ablation/test_controls.py",
+      "source_sha256": "6f9337c5ddea55c28f2bd663e9a8dc22690a1e13a52aa91739d93606a6744737",
+      "published_sha256": "e3c8329bd39d2765aba032df73e84d3acc14d87e172a07c90da2a924166aa903",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/model_tools.py",
+      "source_sha256": "7a31c45d22499310576f0db27bf2a93be64f261d14e0bbfb54733937bad7ed99",
+      "published_sha256": "5a747a7fe9e03d97aea065001d5d9b0f8750c4a22e8fe27efb74a160fc9b9226",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/export_reader_aid.py",
+      "source_sha256": "92998d60a66c164542c7b5ecc12047a547465737e93fc5402ffcf024203292f0",
+      "published_sha256": "741cdf31f6b015e0f48e1d2d15e16df334e2bee0900d0bc9c3efc606f53bf631",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/export_reader_aid.cmd",
+      "source_sha256": "1da7b3896eb709f6f6c43df09cee17d6b2e59dc1a81871878e2ff406a1d973ba",
+      "published_sha256": "fb488c9a63eaad54d9620c3f462679d475d2e21d4b1c195a933c920f9e1ec79d",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/prepare_reader_study.py",
+      "source_sha256": "31c91f644a0cda35e4d993b0f8d8c2f4eac7aca13138e9d902827aefef84b630",
+      "published_sha256": "1b35330b1a85b7532af9f6a9b12eefbd38eaf5de61bd0f6e06cbe1375a055711",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/prepare_reader_study.cmd",
+      "source_sha256": "ce5e1e0b696e217f4f67d096fe8f23ba369ec13e0dfef5dd496d0c342ad282a8",
+      "published_sha256": "f29b4f3a4efe1c8859c8dfca25ba537bdce45ee6c39be0b2ae3a403097eb55b0",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/analyze_reader_study.py",
+      "source_sha256": "13d89bd28aa141972ab5071954f67ea44479c417b69bf6dae27d3a17d352cabf",
+      "published_sha256": "e50bc2a2b58f1d0e8ec5b087a8364916d55dd12d00651c3e4991c89bb205e4e1",
+      "unnecessary_chinese_comments_removed": 0
+    },
+    {
+      "path": "BSPC_revision_experiments/intervention_reader_study/analyze_filled_reader_workbooks.py",
+      "source_sha256": "c23afaac1e15d8db95dcefd98e221882d15c9f0641cda37baa06ab58a0beb735",
+      "published_sha256": "9beee8ef681e23fadb32a94c27e60847f655bbeda2dae30b7bacd02caf0f9600",
+      "unnecessary_chinese_comments_removed": 0
+    }
+  ],
+  "changes": [
+    "Portable code/data paths",
+    "English source comments",
+    "Portable CMD Python selection",
+    "Reader packets default to contours only; probability/concept text requires explicit opt-in",
+    "Feature-proxy utility is protected by a main guard"
+  ],
+  "excluded": [
+    "clinical CSVs",
+    "images and masks",
+    "patient-level predictions",
+    "reader workbooks and case keys",
+    "checkpoints",
+    "logs and run state",
+    "unperformed patient-grouped fivefold and optional intervention protocols",
+    "one-off clinical correction scripts"
+  ]
+}

@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import os
 import cv2
 import torch
@@ -19,12 +27,12 @@ from sklearn.metrics import (
 from advanced_models import Advanced_CMGC_Net
 
 CONFIG = {
-    "train_dir": r"D:\OT3\augmented_dataset\train",
-    "val_dir": r"D:\OT3\augmented_dataset\val",
-    "test_dir": r"D:\OT3\PreprocessedTestData",
-    "csv_path": r"D:\OT3\advanced_model\advanced_clinical_data.csv",
-    "test_csv": r"D:\OT3\advanced_model\advanced_test_clinical_data.csv",
-    "output_root": r"D:\OT3\advanced_model\exp_kfold",
+    "train_dir": str(DATA_ROOT / 'augmented_dataset' / 'train'),
+    "val_dir": str(DATA_ROOT / 'augmented_dataset' / 'val'),
+    "test_dir": str(DATA_ROOT / 'PreprocessedTestData'),
+    "csv_path": str(DATA_ROOT / 'advanced_clinical_data.csv'),
+    "test_csv": str(DATA_ROOT / 'advanced_test_clinical_data.csv'),
+    "output_root": str(CODE_ROOT / 'exp_kfold'),
     
     "start_fold": 1,
     

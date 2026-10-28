@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import os
 import pandas as pd
 import numpy as np
@@ -5,8 +13,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 def analyze_concept_cascades():
-    csv_path = r"D:\OT3\advanced_model\inference_results_combined\inference_patient_predictions.csv"
-    save_dir = r"D:\OT3\advanced_model\interpretability_vis\Concept_Error_Cascades"
+    csv_path = str(CODE_ROOT / 'inference_results_combined' / 'inference_patient_predictions.csv')
+    save_dir = str(CODE_ROOT / 'interpretability_vis' / 'Concept_Error_Cascades')
     os.makedirs(save_dir, exist_ok=True)
     
     if not os.path.exists(csv_path):
@@ -14,7 +22,21 @@ def analyze_concept_cascades():
         return
 
     df = pd.read_csv(csv_path)
-    concepts = ["Internal Echo", "Morphology", "Boundary", "Solid Component", "Septation", "Papillary Projection", "Blood Flow Signal"]
+    concepts = [
+        ("Internal Echo", "Internal_Echo"),
+        ("Morphology", "Morphology"),
+        ("Boundary", "Boundary"),
+        ("Solid Component", "Solid"),
+        ("Septation", "Separation"),
+        ("Papillary Projection", "Nipple"),
+        ("Blood Flow Signal", "Blood_Flow"),
+    ]
+    required = {"Mal_GT", "Mal_Pred"}
+    for _, column in concepts:
+        required.update((f"{column}_GT", f"{column}_Pred"))
+    missing = required.difference(df.columns)
+    if missing:
+        raise ValueError(f"Missing prediction columns: {sorted(missing)}")
     
     df['Mal_Error'] = df['Mal_GT'] != df['Mal_Pred']
     total_mal_errors = df['Mal_Error'].sum()
@@ -25,18 +47,21 @@ def analyze_concept_cascades():
 
     correlation_data = []
     
-    for c in concepts:
-        df[f'{c}_Error'] = df[f'{c}_GT'] != df[f'{c}_Pred']
-        co_occurrence = (df['Mal_Error'] & df[f'{c}_Error']).sum()
+    for display_name, column in concepts:
+        concept_error = df[f'{column}_GT'] != df[f'{column}_Pred']
+        co_occurrence = int((df['Mal_Error'] & concept_error).sum())
         prob_error = (co_occurrence / total_mal_errors) * 100
         
         correlation_data.append({
-            "Clinical Concept": c.replace("_", " "),
+            "Clinical Concept": display_name,
+            "Co-occurrence Count": co_occurrence,
+            "Malignancy Error Count": int(total_mal_errors),
             "Co-occurrence Probability (%)": prob_error
         })
         
     df_corr = pd.DataFrame(correlation_data)
     df_corr = df_corr.sort_values(by="Co-occurrence Probability (%)", ascending=False)
+    df_corr.to_csv(os.path.join(save_dir, "concept_error_cascade.csv"), index=False)
     
     plt.rcParams["font.family"] = "serif"
     plt.rcParams["font.serif"] = ["Times New Roman"]
@@ -58,9 +83,9 @@ def analyze_concept_cascades():
         plt.text(width + 1.0, p.get_y() + p.get_height()/2. + 0.1, f'{width:.1f}%', 
                  ha="left", fontsize=11, fontfamily="serif", fontweight="bold")
 
-    plt.title("What Drives the Diagnostic Errors?\n$P(Concept\ Error\ |\ Diagnostic\ Error)$", 
+    plt.title(f"Concept errors among malignancy errors (n={total_mal_errors})", 
               fontsize=15, fontweight='bold', pad=15, fontfamily="serif")
-    plt.xlabel("Probability of Concept Misclassification Given a Diagnostic Error (%)", fontsize=14, fontfamily="serif", fontweight="bold")
+    plt.xlabel("Concept errors among malignancy errors (%)", fontsize=14, fontfamily="serif", fontweight="bold")
     plt.ylabel("Clinical Concepts (Nodes in GCN)", fontsize=14, fontfamily="serif", fontweight="bold")
     plt.xlim(0, max(df_corr["Co-occurrence Probability (%)"]) + 15)
     

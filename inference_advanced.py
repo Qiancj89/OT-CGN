@@ -1,3 +1,11 @@
+
+import sys as _sys
+from pathlib import Path as _Path
+_public_root = _Path(__file__).resolve().parents[0]
+if str(_public_root) not in _sys.path:
+    _sys.path.insert(0, str(_public_root))
+from project_paths import CODE_ROOT, DATA_ROOT
+
 import os
 import torch
 import torch.nn.functional as F
@@ -15,11 +23,11 @@ from scipy.spatial.distance import directed_hausdorff
 from advanced_models import Advanced_CMGC_Net
 
 CONFIG = {
-    "test_dir": r"D:\OT3\PreprocessedTestData",
-    "test_csv": r"D:\OT3\advanced_model\advanced_test_clinical_data.csv",
-    "train_csv": r"D:\OT3\advanced_model\advanced_clinical_data.csv",
-    "checkpoint_path": r"D:\OT3\advanced_model\checkpoints_advanced\best_combined_model.pth", # 请确保路径正确
-    "output_root": r"D:\OT3\advanced_model\inference_results_combined",
+    "test_dir": str(DATA_ROOT / 'PreprocessedTestData'),
+    "test_csv": str(DATA_ROOT / 'advanced_test_clinical_data.csv'),
+    "train_csv": str(DATA_ROOT / 'advanced_clinical_data.csv'),
+    "checkpoint_path": str(CODE_ROOT / 'checkpoints_advanced' / 'best_combined_model.pth'),
+    "output_root": str(CODE_ROOT / 'inference_results_combined'),
     "device": "cuda" if torch.cuda.is_available() else "cpu"
 }
 
@@ -239,7 +247,7 @@ def run_inference():
     }
     pd.DataFrame([cls_m]).to_csv(os.path.join(CONFIG["output_root"], "classification_metrics_summary.csv"), index=False)
     
-    print("\nEvaluation Finished")
+    print("\n--- Evaluation Finished ---")
     print(f"Patient-Level AUC: {cls_m['AUC']:.4f} | Accuracy: {cls_m['Accuracy']:.4f}")
     print(f"Slice-Level Avg DSC: {df_seg_summary['DSC'].iloc[0]:.4f} | HD: {df_seg_summary['HD'].iloc[0]:.4f}")
 
